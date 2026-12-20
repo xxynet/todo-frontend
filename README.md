@@ -1,5 +1,8 @@
 # TODO 前端（Vue 3 + TypeScript + Vite）
 
+> [!IMPORTANT]
+> 前端已迁至 [todo-api/frontend](https://github.com/xxynet/todo-api/tree/main/frontend)，后续开发和维护都在新仓库进行。以下文档仅适用于旧版独立前端。
+
 对接 [todo-api](https://github.com/xxynet/todo-api) 后端的多用户协作待办清单前端。所有交互均在页面内完成（弹窗、Toast、确认框），不使用浏览器的 `alert` / `confirm` / `prompt`。
 
 ## 功能
